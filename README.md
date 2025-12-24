@@ -188,4 +188,7 @@ All tests are located in the `tests/` directory.
 
 ## License
 
-MIT
+The MIT License (MIT). Please see [License File][link-license] for more information.
+
+
+[link-license]: https://github.com/Webklex/chemiTS/blob/master/LICENSE
